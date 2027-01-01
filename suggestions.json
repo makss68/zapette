@@ -1,0 +1,354 @@
+{
+ "v": 1,
+ "weeks": [
+  {
+   "date": "2027-01-01",
+   "movies": [
+    {
+     "id": "1440264",
+     "name": "FR - Les Nouvelles Mésaventures de Cliff Booth (2026)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bnDQDRV4kRzg3NOkzOUg6qVKS6N.jpg",
+     "categoryId": "857",
+     "ext": "mkv",
+     "year": "2026",
+     "rating": "7.433",
+     "why": "Brad Pitt redevient Cliff Booth, l'homme qui étouffe les scandales d'Hollywood, cette fois devant la caméra de David Fincher.",
+     "score": "RT 78 % presse, 90 % public",
+     "sources": [
+      "https://www.rottentomatoes.com/browse/movies_at_home/critics:certified_fresh~sort:newest"
+     ]
+    },
+    {
+     "id": "1440256",
+     "name": "FR - Club Kid (2026)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/lfznSwfaXWLxW5TR09IoNV9OwhM.jpg",
+     "categoryId": "857",
+     "ext": "mkv",
+     "year": "2026",
+     "rating": "7.9",
+     "why": "Un roi des nuits new-yorkaises découvre qu'il a un fils de 10 ans : une comédie dramatique presque unanimement saluée.",
+     "score": "RT 98 % presse, 96 % public",
+     "sources": [
+      "https://www.rottentomatoes.com/browse/movies_at_home/critics:certified_fresh~sort:newest",
+      "https://criticstop10.com/best-movies-of-2026/"
+     ]
+    },
+    {
+     "id": "1436642",
+     "name": "FR - Wildwood : La prophétie de la forêt (2026)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg",
+     "categoryId": "857",
+     "ext": "mkv",
+     "year": "2026",
+     "rating": "8.268",
+     "why": "Une fille part chercher son petit frère dans une forêt enchantée et dangereuse. L'aventure animée à voir en famille.",
+     "score": "RT 97 % presse, 96 % public",
+     "sources": [
+      "https://www.rottentomatoes.com/browse/movies_at_home/critics:certified_fresh~sort:newest",
+      "https://criticstop10.com/best-movies-of-2026/"
+     ]
+    },
+    {
+     "id": "1439861",
+     "name": "FR - Ray Gunn (2026)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/6nk2JzxSHj8AsecBcL9wfQHObsX.jpg",
+     "categoryId": "857",
+     "ext": "mkv",
+     "year": "2026",
+     "rating": "7.863",
+     "why": "Un détective privé, des aliens et une star dans une ville rétrofuturiste : le retour de Brad Bird, superbe à regarder même si l'intrigue divise.",
+     "score": "RT 89 % presse, 96 % public",
+     "sources": [
+      "https://www.rottentomatoes.com/browse/movies_at_home/critics:certified_fresh~sort:newest",
+      "https://journaldugeek.com/critique/critique-ray-gunn-le-film-qui-met-une-pile-a-dune-3-et-avengers-doomsday-et-on-assume"
+     ]
+    },
+    {
+     "id": "1439058",
+     "name": "FR - Fjord (2026)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3btHoXx6lJtDJEybsCLhkqhNCb9.jpg",
+     "categoryId": "857",
+     "ext": "mkv",
+     "year": "2026",
+     "rating": "7.292",
+     "why": "Un couple très pieux est soupçonné de maltraitance dans un village norvégien. Un drame tendu, sans réponse facile.",
+     "score": "RT 91 % · AlloCiné presse 4,0/5",
+     "sources": [
+      "https://www.allocine.fr/film/meilleurs/presse/decennie-2020/annee-2026/",
+      "https://www.rottentomatoes.com/browse/movies_at_home/critics:certified_fresh~sort:newest"
+     ]
+    },
+    {
+     "id": "1439062",
+     "name": "FR - Paper Tiger (2026)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/iceyq180BysRLlB8s1rf8r5wqin.jpg",
+     "categoryId": "857",
+     "ext": "mkv",
+     "year": "2026",
+     "rating": "7.1",
+     "why": "Queens, 1986 : un frère revient avec une affaire trop belle. James Gray signe un polar familial avec Adam Driver et Scarlett Johansson.",
+     "score": "RT 87 % · 4e du top Benzine",
+     "sources": [
+      "https://www.rottentomatoes.com/browse/movies_at_home/critics:certified_fresh~sort:newest",
+      "https://www.benzinemag.net/2027/01/01/les-meilleurs-films-de-2026-le-top-10-benzine-et-des-lecteurs/"
+     ]
+    },
+    {
+     "id": "1430335",
+     "name": "4K - The Odyssey (2026)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+     "categoryId": "1041",
+     "ext": "mkv",
+     "year": "2026",
+     "rating": "8.02",
+     "why": "Le voyage d'Ulysse vu par Christopher Nolan, à voir sur le plus grand écran de la maison.",
+     "score": "RT 94 % · AlloCiné presse 4,1/5",
+     "sources": [
+      "https://www.allocine.fr/film/meilleurs/presse/decennie-2020/annee-2026/",
+      "https://www.rottentomatoes.com/browse/movies_at_home/critics:certified_fresh~sort:newest"
+     ]
+    },
+    {
+     "id": "1425419",
+     "name": "FR - Soudain (2026)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/bfWVYzLQnykGlDfnnduqLtofRAJ.jpg",
+     "categoryId": "857",
+     "ext": "mkv",
+     "year": "2026",
+     "rating": "8",
+     "why": "Une directrice de maison de retraite remet tout en question après une rencontre. L'un des films les mieux notés de l'année par la presse française.",
+     "score": "AlloCiné presse 4,3/5 · 3e du top Benzine",
+     "sources": [
+      "https://www.allocine.fr/film/meilleurs/presse/decennie-2020/annee-2026/",
+      "https://www.benzinemag.net/2027/01/01/les-meilleurs-films-de-2026-le-top-10-benzine-et-des-lecteurs/"
+     ]
+    },
+    {
+     "id": "1433117",
+     "name": "FR - De la Comédie-Française (2026)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/3ykToOKrgIlKBOkxpRscXNAkzET.jpg",
+     "categoryId": "857",
+     "ext": "mkv",
+     "year": "2026",
+     "rating": "6.758",
+     "why": "Trois heures avant la première, tout déraille en coulisses. Une comédie de troupe joyeuse, primée à l'Alpe d'Huez.",
+     "score": "AlloCiné presse 4,1/5",
+     "sources": [
+      "https://www.allocine.fr/film/meilleurs/presse/decennie-2020/annee-2026/",
+      "https://www.avcesar.com/critique/de-la-comedie-francaise-7088"
+     ]
+    },
+    {
+     "id": "1433860",
+     "name": "EN - You Can See Everything (2026)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+     "categoryId": "1001",
+     "ext": "mp4",
+     "year": "2026",
+     "rating": "8.6",
+     "why": "Elizabeth Holmes se laisse filmer juste avant la prison, et le documentaire bascule dans tout autre chose.",
+     "score": "Cité par 431 critiques sur 683 dans leur top 10",
+     "sources": [
+      "https://criticstop10.com/best-movies-of-2026/",
+      "https://www.rottentomatoes.com/browse/movies_at_home/critics:certified_fresh~sort:newest"
+     ]
+    },
+    {
+     "id": "1437437",
+     "name": "EN - The Only Living Pickpocket in New York (2026)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+     "categoryId": "1001",
+     "ext": "mp4",
+     "year": "2026",
+     "rating": "7.5",
+     "why": "Un vieux pickpocket new-yorkais vole la mauvaise personne. John Turturro y trouve l'un de ses plus beaux rôles.",
+     "score": "RT 96 % presse, 90 % public",
+     "sources": [
+      "https://www.rottentomatoes.com/browse/movies_at_home/critics:certified_fresh~sort:newest",
+      "https://www.timeout.com/movies/the-only-living-pickpocket-in-new-york-review-2026"
+     ]
+    },
+    {
+     "id": "1437965",
+     "name": "EN - Mouse (2026)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
+     "categoryId": "1001",
+     "ext": "mp4",
+     "year": "2026",
+     "rating": "8.3",
+     "why": "L'été d'une lycéenne timide bouleversé par un deuil, raconté avec autant d'humour que de délicatesse.",
+     "score": "RT 99 % presse, 87 % public",
+     "sources": [
+      "https://www.rottentomatoes.com/browse/movies_at_home/critics:certified_fresh~sort:newest",
+      "https://criticstop10.com/best-movies-of-2026/"
+     ]
+    }
+   ],
+   "series": [
+    {
+     "id": "35273",
+     "name": "FR - Harry Potter (2026) (US)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/Aahio8n39glkstegtRvMA3qqk2a.jpg",
+     "categoryId": "1026",
+     "year": "2026",
+     "rating": "7",
+     "why": "Poudlard repart de zéro, plus proche des livres. Presse plutôt conquise, même si certains la trouvent lente.",
+     "score": "RT 83 % · Metacritic 70",
+     "sources": [
+      "https://www.metacritic.com/tv/harry-potter/season-1/",
+      "https://www.goldderby.com/tv/2026/harry-potter-hbo-reviews-critics/"
+     ]
+    },
+    {
+     "id": "31504",
+     "name": "FR - The Lowdown (2025) (US)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/aPd3Zn6c3iAMwhr79TPTtb6ovzF.jpg",
+     "categoryId": "885",
+     "year": "2025",
+     "rating": "7",
+     "why": "Ethan Hawke en journaliste débraillé qui fouille les secrets de Tulsa. La saison 2 est parmi les mieux notées de l'année.",
+     "score": "Metacritic 92 (saison 2)",
+     "sources": [
+      "https://www.metacritic.com/pictures/best-new-tv-shows-of-2026/",
+      "https://www.yahoo.com/entertainment/tv/reviews/articles/best-tv-shows-2026-critics-181500551.html"
+     ]
+    },
+    {
+     "id": "26710",
+     "name": "FR - Rivals (2024) (GB)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/2JGsqTciDo5YEUDQAD8FN59NL3G.jpg",
+     "categoryId": "885",
+     "year": "2024",
+     "rating": "7",
+     "why": "La télé anglaise des années 80, ses coups bas et ses liaisons. La saison 2 est l'une des préférées de la critique américaine.",
+     "score": "N° 1 d'une critique de Variety",
+     "sources": [
+      "https://www.yahoo.com/entertainment/tv/reviews/articles/best-tv-shows-2026-critics-181500551.html",
+      "https://www.yahoo.com/entertainment/tv/articles/top-20-best-shows-2026-235819462.html"
+     ]
+    },
+    {
+     "id": "34626",
+     "name": "EN - Cupertino (2026) (US)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/70AhJpOqU2oKyQF2paJA764CSje.jpg",
+     "categoryId": "486",
+     "year": "2026",
+     "rating": "5",
+     "why": "Des avocats de la Silicon Valley contre les géants de la tech, par les créateurs de The Good Wife.",
+     "score": "Metacritic 85",
+     "sources": [
+      "https://www.metacritic.com/pictures/best-new-tv-shows-of-2026/",
+      "https://www.yahoo.com/entertainment/tv/reviews/articles/best-tv-shows-2026-critics-181500551.html"
+     ]
+    },
+    {
+     "id": "33257",
+     "name": "FR - Widow's Bay (2026) (US)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/99f8XKkUXC2pKGqNzbUgA9Ui1zA.jpg",
+     "categoryId": "1026",
+     "year": "2026",
+     "rating": "7",
+     "why": "Un maire veut attirer les touristes sur une île que tout le monde dit maudite. Drôle et effrayant, présent dans plusieurs palmarès de l’année.",
+     "score": "Dans les palmarès Écran Large et TCA",
+     "sources": [
+      "https://www.ecranlarge.com/series/dossier/tops-meilleures-series-2026-ecran-large",
+      "https://www.yahoo.com/entertainment/tv/articles/top-20-best-shows-2026-235819462.html"
+     ]
+    },
+    {
+     "id": "34499",
+     "name": "FR - À l'est d'Éden (2026) (US)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ygwE4kbLxKApQoC26Q0DiJQnkMl.jpg",
+     "categoryId": "1026",
+     "year": "2026",
+     "rating": "8",
+     "why": "Florence Pugh domine cette relecture du roman de Steinbeck, recentrée sur la redoutable Cathy Ames.",
+     "score": "Metacritic 80",
+     "sources": [
+      "https://www.metacritic.com/pictures/best-new-tv-shows-of-2026/",
+      "https://www.yahoo.com/entertainment/tv/reviews/articles/best-tv-shows-2026-critics-181500551.html"
+     ]
+    },
+    {
+     "id": "34109",
+     "name": "FR - Tip Toe (2026) (GB)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/nhOm2TM9iarJmsSMBkX0hHqA58j.jpg",
+     "categoryId": "1026",
+     "year": "2026",
+     "rating": "6",
+     "why": "Deux voisins de Manchester, une tension qui monte, un drame annoncé. Cinq épisodes signés Russell T Davies.",
+     "score": "Metacritic 84 · AlloCiné presse 4,0/5",
+     "sources": [
+      "https://www.ecranlarge.com/series/dossier/tops-meilleures-series-2026-ecran-large",
+      "https://www.allocine.fr/series/meilleures/decennie-2020/annee-2026/"
+     ]
+    },
+    {
+     "id": "32516",
+     "name": "FR - L'affaire Laura Stern (2026) (FR)",
+     "cover": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wrIyBvXC6wfOY1lIhBgxhxMIABS.jpg",
+     "categoryId": "1026",
+     "year": "2026",
+     "why": "Une pharmacienne qui aide des femmes battues décide de répondre à la violence. Quatre épisodes portés par Valérie Bonneton.",
+     "score": "AlloCiné presse 4,2/5",
+     "sources": [
+      "https://www.allocine.fr/series/meilleures/decennie-2020/annee-2026/",
+      "https://1001rss.com/article/4385967-les-meilleures-series-de-2026-le-top-10-des-critiques-de-telerama"
+     ]
+    }
+   ],
+   "keys": [
+    "vod les nouvelles mesaventures de cliff booth",
+    "vod the further mis adventures of cliff booth",
+    "vod club kid",
+    "vod wildwood",
+    "vod wildwood la prophetie de la foret",
+    "vod ray gunn",
+    "vod fjord",
+    "vod paper tiger",
+    "vod the odyssey",
+    "vod lodyssee",
+    "vod soudain",
+    "vod de la comedie francaise",
+    "vod you can see everything",
+    "vod the only living pickpocket in new york",
+    "vod mouse",
+    "series harry potter",
+    "series the lowdown",
+    "series rivals",
+    "series cupertino",
+    "series widows bay",
+    "series a lest deden",
+    "series east of eden",
+    "series tip toe",
+    "series laffaire laura stern"
+   ]
+  }
+ ],
+ "past": [
+  "vod les nouvelles mesaventures de cliff booth",
+  "vod the further mis adventures of cliff booth",
+  "vod club kid",
+  "vod wildwood",
+  "vod wildwood la prophetie de la foret",
+  "vod ray gunn",
+  "vod fjord",
+  "vod paper tiger",
+  "vod the odyssey",
+  "vod lodyssee",
+  "vod soudain",
+  "vod de la comedie francaise",
+  "vod you can see everything",
+  "vod the only living pickpocket in new york",
+  "vod mouse",
+  "series harry potter",
+  "series the lowdown",
+  "series rivals",
+  "series cupertino",
+  "series widows bay",
+  "series a lest deden",
+  "series east of eden",
+  "series tip toe",
+  "series laffaire laura stern"
+ ]
+}
